@@ -1,2 +1,2 @@
 # riotdns
-riotdns
+riotdns!
