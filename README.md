@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 [![Made in Iran](https://img.shields.io/badge/made_in-iran-ffd700.svg?labelColor=0057b7)](https://github.com/AlirezaPlusOfficial)
 [![Build](https://img.shields.io/github/actions/workflow/status/AlirezaPlusOfficial/RiotDNS/main.yml?branch=master)](https://github.com/AlirezaPlusOfficial/RiotDNS/actions)
 [![Release](https://img.shields.io/github/release/AlirezaPlusOfficial/RiotDNS.svg)](https://github.com/AlirezaPlusOfficial/RiotDNS/releases)
@@ -81,3 +82,7 @@ NOTE : ScreenShot Is Related To Version ( 2.0.0.0 )
 | Operation System | Download Link                                                                      |
 | ------------ | -------------------------------------------------------------------------------------- |
 | Windows       | <a href="https://github.com/AlirezaPlusOfficial/RiotDNS/releases/download/main/RiotDNS_Compiled_Windows.zip">Download</a> |
+=======
+# riotdns
+riotdns!
+>>>>>>> 44dfcd76d05fbcb11a17670d41dd77146985f782

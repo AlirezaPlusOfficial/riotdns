@@ -71,6 +71,11 @@ namespace RiotDNS
                             objdns["DNSServerSearchOrder"] = settings.keepsolidAdr;
                             mo.InvokeMethod("SetDNSServerSearchOrder", objdns, null);
                         }
+                        else if (DnsName == "Shelter Free")
+                        {
+                            objdns["DNSServerSearchOrder"] = settings.shelterfreeAdr;
+                            mo.InvokeMethod("SetDNSServerSearchOrder", objdns, null);
+                        }
                     }
                 }
             }

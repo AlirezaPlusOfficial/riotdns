@@ -1,7 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <update>
+<<<<<<< HEAD
   <version>2.0.2.4</version>
   <url>https://github.com/AlirezaPlusOfficial/RiotDNS/blob/master/Builds/RiotDNS_v2.0.2.4r.zip?raw=true</url>
+=======
+  <version>2.0.3.0</version>
+  <url>https://unfazed.ir/services/riotdns/RiotDNS_v2.0.3.0r.zip</url>
+>>>>>>> 44dfcd76d05fbcb11a17670d41dd77146985f782
   <message>A new version of RiotDNS is now available. Please update the software!</message>
   <auto>true</auto>
 </update>
